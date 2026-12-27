@@ -78,7 +78,7 @@
             <li><a href="http://npo-doooooooo.org/" target="_blank"><img src="images/doooooooo.png" alt="DOOOOOOO" width="104" /></a></li>
           </ul>
 
-          <div class="copy"><small>&copy; 2022 ROPPONGI EXPRESS</small></div>
+          <div class="copy"><small>&copy; 2017–<span id="copy-year">2026</span> ROPPONGI EXPRESS</small></div>
         </div>
       </div>
     </div>
@@ -133,5 +133,6 @@
         setTimeout("countDown()", 1000);
       }
     </script>
-  </body>
+  <script>document.getElementById('copy-year').textContent = new Date().getFullYear();</script>
+</body>
 </html>
