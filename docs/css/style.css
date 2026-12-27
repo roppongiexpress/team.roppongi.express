@@ -415,3 +415,8 @@ a:hover {
 }
 
 /*# sourceMappingURL=style.css.map */
+.bottom-block ul.sponsor{margin:0 auto 50px;max-width:620px}
+.bottom-block ul.sponsor li{flex:0 0 33.333%;box-sizing:border-box;margin-bottom:20px;padding:0 6px}
+.bottom-block ul.sponsor li a{display:flex;align-items:center;justify-content:center;height:52px}
+.bottom-block ul.sponsor li img{max-height:52px;max-width:100%;object-fit:contain}
+@media screen and (max-width:576px){.bottom-block ul.sponsor{margin-bottom:15px}.bottom-block ul.sponsor li a{height:40px}.bottom-block ul.sponsor li img{max-height:40px}}
